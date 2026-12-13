@@ -1,7 +1,7 @@
 {
   "name": {
-    "en": "OpenSprinkler controller",
-    "no": "OpenSprinkler-kontroller"
+    "en": "Controller",
+    "no": "Kontroller"
   },
   "height": 300,
   "settings": [

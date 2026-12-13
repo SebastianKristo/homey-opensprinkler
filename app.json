@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "no.kristo.opensprinkler",
-  "version": "2.2.4",
+  "version": "2.2.5",
   "compatibility": ">=12.3.0",
   "sdk": 3,
   "platforms": [
@@ -583,8 +583,8 @@
   "widgets": {
     "controller": {
       "name": {
-        "en": "OpenSprinkler controller",
-        "no": "OpenSprinkler-kontroller"
+        "en": "Controller",
+        "no": "Kontroller"
       },
       "height": 300,
       "settings": [
@@ -619,8 +619,8 @@
     },
     "zones": {
       "name": {
-        "en": "OpenSprinkler zones",
-        "no": "OpenSprinkler-soner"
+        "en": "Zones",
+        "no": "Soner"
       },
       "height": 520,
       "settings": [
