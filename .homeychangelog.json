@@ -10,5 +10,8 @@
   },
   "2.2.4": {
     "en": "New device images that follow the Homey guidelines: the device drawn on a white background."
+  },
+  "2.2.5": {
+    "en": "Shorter widget names."
   }
 }
