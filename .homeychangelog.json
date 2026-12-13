@@ -7,5 +7,8 @@
   },
   "2.2.3": {
     "en": "new fix"
+  },
+  "2.2.4": {
+    "en": "New device images that follow the Homey guidelines: the device drawn on a white background."
   }
 }
